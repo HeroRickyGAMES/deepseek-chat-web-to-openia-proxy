@@ -1,0 +1,19 @@
+# Credenciais locais — o login.py cria/atualiza este ficheiro
+config.json
+
+# Perfis / logs do browser de login
+.browser-profile/
+.chrome-debug-profile/
+.login-chrome.err
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db

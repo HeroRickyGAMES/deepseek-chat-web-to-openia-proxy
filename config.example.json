@@ -1,0 +1,15 @@
+{
+  "port": 8000,
+  "host": "127.0.0.1",
+  "userToken": "",
+  "cookie": "",
+  "deviceId": "",
+  "hifLeim": "",
+  "shumeiDeviceId": "",
+  "locale": "pt_BR",
+  "timezoneOffset": -10800,
+  "clientVersion": "2.10.0",
+  "defaultModel": "deepseek-chat",
+  "searchEnabled": false,
+  "thinkingEnabled": false
+}
